@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td><a href="https://github.com/shiniru02/VolumeBoost">VolumeBoost</a></td>
-    <td>Усиление громкости вкладки Chrome до 600 %</td>
+    <td>Усиление громкости вкладки Chrome%</td>
     <td><a href="https://github.com/shiniru02/VolumeBoost/releases">Релизы</a></td>
   </tr>
   <tr>
