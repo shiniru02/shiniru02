@@ -20,6 +20,11 @@
     <td><a href="https://github.com/shiniru02/TachimangaRU#как-добавить-в-tachimanga">Установка</a></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/shiniru02/VolumeBoost">VolumeBoost</a></td>
+    <td>Усиление громкости вкладки Chrome до 600 %</td>
+    <td><a href="https://github.com/shiniru02/VolumeBoost/releases">Релизы</a></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/shiniru02/ArbuzVPN">ArbuzVPN</a></td>
     <td></td>
     <td><a href="https://github.com/shiniru02/ArbuzVPN">Репозиторий</a></td>
@@ -28,10 +33,5 @@
     <td><a href="https://github.com/shiniru02/VideoSaveBot">VideoSaveBot</a></td>
     <td></td>
     <td><a href="https://github.com/shiniru02/VideoSaveBot">Репозиторий</a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/shiniru02/VolumeBoost">VolumeBoost</a></td>
-    <td></td>
-    <td><a href="https://github.com/shiniru02/VolumeBoost">Репозиторий</a></td>
   </tr>
 </table>
